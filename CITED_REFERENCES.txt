@@ -1,0 +1,105 @@
+References (as listed in arXiv:2506.21734 - "Hierarchical Reasoning Model")
+
+1. Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep Learning. MIT Press. http://www.deeplearningbook.org
+2. He, K., Zhang, X., Ren, S., & Sun, J. (2015). Deep residual learning for image recognition. CVPR 2016.
+3. Strobl, L. (2023). Average-hard attention transformers are constant-depth uniform threshold circuits.
+4. Bylander, T. (1991). Complexity results for planning. IJCAI'91.
+5. Merrill, W. & Sabharwal, A. (2023a). A logic for expressing log-precision transformers. NeurIPS 2023a.
+6. Chiang, D. (2025). Transformers in DLOGTIME-uniform TC0. Transactions on Machine Learning Research, 2025.
+7. Lehnert, L., Sukhbaatar, S., Su, D., Zheng, Q., McVay, P., Rabbat, M., & Tian, Y. (2024a). Beyond A*: Better planning with transformers via search dynamics bootstrapping. First Conference on Language Modeling, 2024a.
+8. Bounsi, W., Ibarz, B., Dudzik, A., Hamrick, J. B., Markeeva, M., Vitvitskyi, A., Pascanu, R., & Velickovic, P. (2024). Transformers meet neural algorithmic reasoners. arXiv:2406.09308.
+9. Merrill, W. & Sabharwal, A. (2023b). The parallelism tradeoff: Limitations of log-precision transformers. TACL, 11:531–545, 2023b.
+10. Wei, J., Tay, Y., et al. (2022). Chain-of-thought prompting elicits reasoning in large language models. arXiv:2201.11903.
+11. Merrill, W. & Sabharwal, A. (2024). The expressive power of transformers with chain of thought. ICLR 2024.
+12. Chen, X., Chi, R. A., Wang, X., & Zhou, D. (2024). Premise order matters in reasoning with large language models. arXiv:2402.08939.
+13. Xu, R., Qi, Z., & Xu, W. (2024). Preemptive answer "attacks" on chain-of-thought reasoning. ACL 2024.
+14. Villalobos, P., Ho, A., Sevilla, J., Besiroglu, T., Heim, L., & Hobbhahn, M. (2022). Will we run out of data? arXiv:2211.04325.
+15. Chen, X., Zhao, A., Xia, H., Lu, X., Wang, H., Chen, Y., Zhang, W., Wang, J., Li, W., & Shen, X. (2025). Reasoning beyond language: survey on latent CoT reasoning, 2025.
+16. Shen, X., Wang, Y., Shi, X., Wang, Y., Zhao, P., & Gu, J. (2024). Training large language models to reason in a continuous latent space. arXiv:2412.07423.
+17. Fedorenko, E., Piantadosi, S. T., & Gibson, E. A. F. (2024). Language is primarily a tool for communication rather than thought. Nature, 630(8017):575–586.
+18. Wang, H., Ma, S., Dong, L., Huang, S., Zhang, D., & Wei, F. (2024). DeepNet: Scaling transformers to 1,000 layers. IEEE TPAMI, 2024.
+19. Lillicrap, T. P. & Santoro, A. (2019). Backpropagation through time and the brain. Current Opinion in Neurobiology, 55:82–89.
+20. Murray, J. D., Bernacchia, A., Freedman, D. J., Romo, R., Wallis, J. D., Cai, X., Padoa-Schioppa, C., Pasternak, T., Seo, H., et al. (2014). A hierarchy of intrinsic timescales across primate cortex. Nat Neurosci, 17(12):1661–1663.
+21. Zeraati, R., Shi, Y.-L., Steinmetz, N. A., Gieselmann, M. A., Thiele, A., Moore, T., Levina, A., & Engel, T. A. (2023). Intrinsic timescales in the visual cortex. Nat Commun, 14(1):1858.
+22. Huntenburg, J. M., Bazin, P.-L., & Margulies, D. S. (2018). Large-scale gradients in human cortical organization. Trends in Cognitive Sciences, 22(1):21–31.
+23. Lamme, V. A. F. & Roelfsema, P. R. (2000). The distinct modes of vision offered by feedforward and recurrent processing. Trends Neurosci, 23(11):571–579.
+24. Bastos, A. M., Usrey, W. M., Adams, R. A., Mangun, G. R., Fries, P., & Friston, K. J. (2012). Canonical microcircuits for predictive coding. Neuron, 76(4):695–711.
+25. Kaleb, K., Feulner, B., Gallego, J., & Clopath, C. (2024). Feedback control guides credit assignment in recurrent neural networks. NeurIPS 2024.
+26. Hinton. (2020). Backpropagation and the brain. Nature Reviews Neuroscience, 21(6):335–346.
+27. Chollet, F. (2019). On the measure of intelligence (Abstraction and Reasoning Corpus). arXiv:1911.01547.
+28. Chollet, F., Knoop, M., Kamradt, G., & Landers, B. (2024). ARC prize 2024: Technical report. arXiv:2412.04604.
+29. Chollet, F., Knoop, M., Kamradt, G., Landers, B., & Pinkard, H. (2025). ARC-AGI-2: A new challenge for frontier AI reasoning systems. arXiv:2505.11831.
+30. Buzsáki, G. (2000). Gamma, alpha, delta, and theta oscillations govern cognitive processes. Int J Psychophysiol, 39:241–248.
+31. Buzsáki, G. (2006). Rhythms of the Brain. Oxford University Press.
+32. Pahor, A. & Jaušovec, N. (2014). Theta–gamma cross-frequency coupling relates to human intelligence. Intelligence, 46:283–290.
+33. Tort, A. B. L., Komorowski, R. W., Manns, J. R., Kopell, N. J., & Eichenbaum, H. (2009). Theta–gamma coupling increases during learning. PNAS, 106(49):20942–20947.
+34. Scellier, B. & Bengio, Y. (2016). Equilibrium propagation: Bridging the gap between energy-based models and backpropagation. Front Comput Neurosci, 11, 2016.
+35. Bellec, G., Scherr, F., Subramoney, A., Hajek, E., Salaj, D., Legenstein, R., & Maass, W. (2020). A solution to the learning dilemma for recurrent networks of spiking neurons. Nat Commun, 11, 2020.
+36. Bai, S., Kolter, J. Z., & Koltun, V. (2019). Deep equilibrium models. NeurIPS 2019.
+37. Geng, Z., Zhang, X., Bai, S., Wang, Y., & Lin, Z. (2021). On training implicit models. arXiv:2111.05177.
+38. Begus, K. & Bonawitz, E. (2020). The rhythm of learning: Theta oscillations as an index of active learning in infancy. Dev Cogn Neurosci, 45:100810.
+39. Bai, S., Geng, Z., Savani, Y., & Kolter, J. Z. (2022). Deep Equilibrium Optical Flow Estimation. CVPR 2022.
+40. Ramzi, Z., Mannel, F., Bai, S., Starck, J.-L., Ciuciu, P., & Moreau, T. (2021). SHINE: Sharing the inverse estimate from the forward pass for bi-level optimization and implicit models. arXiv:2106.00553.
+41. Bai, S., Koltun, V., & Kolter, J. Z. (2021). Stabilizing equilibrium models by jacobian regularization. ICML 2021.
+42. Kahneman, D. & Egan, P. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.
+43. Lieberman, M. D. (2007). Social cognitive neuroscience: a review of core processes. Annu Rev Psychol, 58(1):259–289.
+44. Buckner, R. L., Andrews-Hanna, J. R., & Schacter, D. L. (2008). The brain’s default network. Ann NY Acad Sci, 1124(1):1–38.
+45. Raichle, M. E. (2015). The brain’s default mode network. Annu Rev Neurosci, 38(1):433–451.
+46. Westbrook, A. & Braver, T. S. (2015). Cognitive effort: A neuroeconomic approach. Cogn Affect Behav Neurosci, 15:395–415.
+47. Sutton, R. S. & Barto, A. G. (2018). Reinforcement Learning: An Introduction. MIT Press.
+48. Mnih, V., Kavukcuoglu, K., Silver, D., Graves, A., Antonoglou, D., Wierstra, D., & Riedmiller, M. (2013). Playing Atari with deep reinforcement learning. arXiv:1312.5602.
+49. Gallici, M., Fellows, M., Ellis, B., Pou, B., Masmitja, I., Foerster, J. N., & Martin, M. (2025). Simplifying deep temporal difference learning, 2025.
+50. Xie, S. & Li, Z. (2024). Implicit bias of AdamW: L_infty norm constrained optimization. arXiv:2404.04454.
+51. Prieto, L., Barsbey, M., Mediano, P. A. M., & Birdal, T. (2025). Grokking at the edge of numerical stability. ICLR 2025.
+52. Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). Attention is all you need. NeurIPS 2017.
+53. Meta AI (2024). Llama 3: State-of-the-art open weight language models. Technical report.
+54. Su, J., Ahmed, M., Lu, Y., Pan, S., Bo, W., & Liu, Y. (2024). Roformer: Enhanced transformer with rotary position embedding. Neurocomputing, 568:127063.
+55. Shazeer, N. (2020). GLU variants improve transformer. arXiv:2002.05202.
+56. Zhang, B. & Sennrich, R. (2019). Root mean square layer normalization. arXiv:1910.07467.
+57. Klambauer, G., Unterthiner, T., & Hochreiter, S. (2017). Self-normalizing neural networks. NeurIPS 2017.
+58. JAX Developers (2025). jax.nn.initializers.lecun_normal. Google Research, 2025.
+59. LeCun, Y., Bottou, L., Orr, G. B., & Müller, K.-R. (2002). Efficient backprop. In Neural Networks: Tricks of the Trade.
+60. Everett, K. E., Xiao, L., Wortsman, M., Alemi, A. A., Novak, R., Liu, P. J., Gur, I., Sohl-Dickstein, J., Kaelbling, L. P., Lee, J., & Pennington, J. (2024). Scaling exponents across parameterizations and optimizers. ICML 2024.
+61. Kingma, D. P. & Ba, J. (2017). Adam: A method for stochastic optimization.
+62. Palm, R. B., Paquet, U., & Winther, O. (2017). Recurrent relational networks. NeurIPS 2017.
+63. Long, J. (2023). Large language model guided tree-of-thought. arXiv:2305.08291.
+64. Du, Y., Mao, J., & Tenenbaum, J. (2024). Learning iterative reasoning through energy diffusion. arXiv:2406.11179.
+65. Park, K. (2018). Can convolutional neural networks crack sudoku puzzles? (GitHub).
+66. Hodoku. Single-digit techniques. (website).
+67. Dillion, T. (2025). Tdoku: A fast sudoku solver and generator. (website).
+68. Seely, J., Imajuku, Y., Zhao, T., Cetin, E., & Jones, L. (2025). Sudoku-bench: Evaluating creative reasoning with sudoku variants. arXiv:2505.16135.
+69. Darlow, L., Regan, C., Risi, S., Seely, J., & Jones, L. (2025). Continuous thought machines. arXiv:2505.05522.
+70. Su, D., Sukhbaatar, S., Rabbat, M., Tian, Y., & Zheng, Q. (2025). Dualformer: Controllable fast and slow thinking by learning with randomized reasoning traces, 2025.
+71. Lehnert, L., Sukhbaatar, S., Su, D., Zheng, Q., McVay, P., Rabbat, M., & Tian, Y. (2024b). Beyond A*: Better planning with transformers via search dynamics bootstrapping. First Conference on Language Modeling, 2024b.
+72. Kapadia, M., Garcia, F., Boatright, C. D., & Badler, N. I. (2013). Dynamic search on the GPU. IROS 2013.
+73. Liao, I. & Gu, A. (2025). ARC-AGI without pretraining. (blog post / URL).
+74. Posani, L., Wang, S., Muscinelli, S. P., Paninski, L., & Fusi, S. (2025). Rarely categorical, always high-dimensional. bioRxiv 2025.
+75. Rigotti, M., Barak, O., Warden, M. R., Wang, X.-J., Daw, N. D., Miller, E. K., & Fusi, S. (2013). The importance of mixed selectivity in complex cognitive tasks. Nature, 497:585–590.
+76. Mante, V., Sussillo, D., Shenoy, K. V., & Newsome, W. T. (2013). Context-dependent computation by recurrent dynamics in prefrontal cortex. Nature, 503(7474):78–84.
+77. Miller, E. K. & Cohen, J. D. (2001). An integrative theory of prefrontal cortex function. Annu Rev Neurosci, 24(1):167–201.
+78. Maass, W. (2002). Real-time computing without stable states: a new framework for neural computation based on perturbations. Neural Comput, 14(11):2531–2560.
+79. Altan, E., Solla, S. A., Miller, L. E., & Perreault, E. J. (2021). Estimating the dimensionality of the manifold underlying multi-electrode neural recordings. PLoS Comput Biol, 17(11):e1008591.
+80. Papyan, V., Han, X. Y., & Donoho, D. L. (2020). Prevalence of neural collapse during the terminal phase of deep learning training. PNAS, 117(40):24652–24663.
+81. Fang, C., He, H., Long, Q., & Su, W. J. (2021). Exploring deep neural networks via layer-peeled model: Minority collapse in imbalanced training. PNAS, 118(43):e2103091118.
+82. Zhu, Z., Ding, T., Zhou, J., Li, X., You, C., Sulam, J., & Qu, Q. (2021). A geometric analysis of neural collapse with unconstrained features. NeurIPS 2021.
+83. Graves, A., Wayne, G., & Danihelka, I. (2014). Neural Turing Machines, 2014.
+84. Graves, A., Wayne, G., Reynolds, M., Harley, T., Danihelka, I., Grabska-Barwińska, A., Gómez Colmenarejo, S., Grefenstette, E., Ramalho, T., et al. (2016). Hybrid computing using a neural network with dynamic external memory. Nature, 538(7626):471–476.
+85. Kaiser, L. & Sutskever, I. (2016). Neural GPUs learn algorithms. ICLR 2016.
+86. Geiping, J., McLeish, S., Jain, N., Kirchenbauer, J., Singh, S., Bartoldson, B. R., Kailkhura, B., Bhatele, A., & Goldstein, T. (2025). Scaling up test-time compute with latent reasoning: A recurrent depth approach, 2025.
+87. Liu, T. & Low, K. H. (2023). GOAT: Fine-tuned LLaMA outperforms GPT-4 on arithmetic tasks. arXiv:2305.14201.
+88. Graves, A. (2016). Adaptive computation time for recurrent neural networks. arXiv:1603.08983.
+89. Banino, A., Balaguer, J., & Blundell, C. (2021). PonderNet: Learning to ponder. arXiv:2107.05407.
+90. Eliasmith, C., Stewart, T. C., Choo, X., Bekolay, T., DeWolf, T., Tang, Y., & Rasmussen, D. (2012). A large-scale model of the functioning brain. Science, 338(6111):1202–1205.
+91. Whittington, J. C. R., Muller, T. H., Mark, S., Chen, G., Barry, C., Burgess, N., & Behrens, T. E. J. (2020). The Tolman-Eichenbaum Machine. Cell, 183(5):1249–1263.
+92. Buesing, L., Bill, J., Nessler, B., & Maass, W. (2011). Neural dynamics as sampling: PLoS Comput Biol, 7(11):e1002211.
+93. Hihi, S. & Bengio, Y. (1995). Hierarchical recurrent neural networks for long-term dependencies. NeurIPS vol.8.
+94. Koutník, J., Greff, K., Gomez, F. J., & Schmidhuber, J. (2014). A clockwork RNN. ICML 2014.
+95. Dehghani, M., Gouws, S., Vinyals, O., Uszkoreit, J., & Kaiser, Ł. (2018). Universal Transformers. arXiv:1807.03819.
+96. Wang, Y., Yang, Q., Zeng, Z., Ren, L., Liu, L., Peng, B., Cheng, H., He, X., Wang, K., Gao, J., Chen, W., Wang, S., Du, S., & Shen, Y. (2025). Reinforcement learning for reasoning in large language models with one training example, 2025. arXiv:2504.20571.
+97. Muennighoff, N. (2025). S1: Simple test-time scaling. arXiv:2502.23456.
+98. Wen, L., Cai, Y., Xiao, F., He, X., An, Q., Du, Z., Du, Y., Liu, J., Tang, L., Lv, X., Zou, H., Deng, Y., Jia, S., & Zhang, X. (2025). Light-R1: Curriculum SFT, DPO and RL for long CoT from scratch and beyond, 2025.
+99. Li, X., Zou, H., & Liu, P. (2025). LIMR: Less is more for RL scaling, 2025.
+100. Dao, T. & Gu, A. (2024). Transformers are SSMs: Generalized models and efficient algorithms through structured state space duality. arXiv:2405.21060.
+101. Guo, H., Yang, S., Goel, T., Xing, E. P., Dao, T., & Kim, Y. (2025). Log-linear attention. arXiv:2506.04761.
+
+(Generated from the arXiv HTML references for HRM, v3)
